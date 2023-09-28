@@ -1,8 +1,8 @@
-- I love the beginner tutorials they are easy to catch up. However, I felt the progress went a bit too fast last week since we started using SwiftUI. I am a bit afraid that I could not catch up. 
+- I love the beginner tutorials they are easy to catch up with. However, I felt the progress went a bit too fast last week since we started using SwiftUI. I am a bit afraid that I could not catch up.
 
-- I learned arrays and randoms which are super helpful for this week's assignment (I got some basic knowledge on arrays and random since I learned some python).
+- I learned arrays and randoms which are super helpful for this week's assignment (I got some basic knowledge on arrays and random since I learned some Python).
 
-- For this week's assignment, I wrote a little program that generate 10 random rectangles in different sizes and colors. 
+- For this week's assignment, I wrote a program that generates 10 random rectangles in different sizes and colors.
  1. I first created an empty array 'RectangleData' structs.
  2. I created 'ImageGeneratorView' as a custom view that displays the rectangles, which is 200 x 200 pixels.
  3. generateRandomImage() to generate random rectangles.
